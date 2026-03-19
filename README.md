@@ -1,3 +1,6 @@
+(Abandoned project. When I realized I could write my project in Python
+instead if I wanted actually working associative arrays.)
+
 **THE HASHINATOR**: you'll need it on your side if you want to use
 associative arrays in zsh.
 
